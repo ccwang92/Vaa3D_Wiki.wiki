@@ -5,7 +5,7 @@ Note: this is only my own experience of building Vaa3d in ubuntu 20.04. You shou
 
 You should have both Qt and C++ compiler ready on your system.
 
-1. Download the Qt 4.8.6 (qt-everywhere-opensource-src-4.8.6.zip) from here[https://download.qt.io/archive/qt/]
+1. Download the Qt 4.8.6 (qt-everywhere-opensource-src-4.8.6.zip) from <a href='https://download.qt.io/archive/qt/'>here</a>
 <br>
 <br>
 2. Unpack it to <code>/usr/local/Trolltech</code> such that your qmake path is <code>/usr/local/Trolltech/Qt-4.8.6/bin/qmake</code>.<br>
