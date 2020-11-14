@@ -71,13 +71,11 @@ Select the index of gcc 4.8 and enter.
 
 
 ### Make sure `opengl-dev` is installed
-<code><pre> 
-$ sudo apt-get install mesa-common-dev
+<code><pre> $ sudo apt-get install mesa-common-dev
 $ sudo apt-get install libglu1-mesa-dev
 </code></pre>
 To successfully build terafly, you may also need to install the libhdf5-dev
-<code><pre>
-$ sudo apt-get install libhdf5-dev
+<code><pre>$ sudo apt-get install libhdf5-dev
 </code></pre>
 
 <h2><font color='blue'>Download Source Code and Build  </font></h2>
@@ -127,9 +125,9 @@ You may replace the "-j4" using "-j8", "-j2", or "-j16", depending on how many C
 
 
 ### Caveat:
-After the building,you will see the vaa3d executable under "bin" folder.
+After the building, you will see the vaa3d executable under "bin" folder.
 
-But before you run "./bin/vaa3d" executable, please make sure you set the LD_LIBRARY_PATH by adding the following line to .bashrc:
+But before you run "./bin/vaa3d" executable, please make sure you set the LD_LIBRARY_PATH by adding the following line to ~/.bashrc:
 <code><pre>
 export LD_LIBRARY_PATH= <your/local/path/to/v3d_external>/v3d_main/common_lib/lib/`
 </code></pre>
