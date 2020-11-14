@@ -66,7 +66,7 @@ $ sudo apt-get install g++-4.8
 </code></pre>
 
 After successfully installing GCC4.8, set it as the priority with
-<code><pre> sudo update-alternatives --config gcc</code></pre>
+<code><pre> $ sudo update-alternatives --config gcc</code></pre>
 Select the index of gcc 4.8 and enter.
 
 
