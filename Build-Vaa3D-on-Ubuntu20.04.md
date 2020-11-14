@@ -19,7 +19,7 @@ You should have both Qt and C++ compiler ready on your system.
 
     <blockquote>This declares the new location <code>/usr/local/Trolltech/Qt-4.8.6/bin</code> as well as the original path declared as <code>$PATH</code>.</blockquote>
 
-    <ul><li>Save the file in <code>nano</code> by clicking <code>control+o</code> and confirming the name of the file is <code>.bash_profile</code> by hitting return. And the <code>control+x</code> to exit <code>nano</code>
+    <ul><li>Save the file in <code>nano</code> by clicking <code>control+o</code> and confirming the name of the file is <code>.bashrc</code> by hitting return. And the <code>control+x</code> to exit <code>nano</code>
     </li>
     <li>relaunch the Terminal and check that your <code>qmake</code> works by typing
     <pre><code>  $ qmake --version    </code></pre>
