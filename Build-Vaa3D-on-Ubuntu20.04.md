@@ -9,9 +9,12 @@ You should have both Qt and C++ compiler ready on your system.
 
 2. Unpack it to <code>/usr/local/Trolltech</code> such that your qmake path is <code>/usr/local/Trolltech/Qt-4.8.6/bin/qmake</code>.
 
-3. build qt by executing "./configure" and "make" in the terminal in the qt folder (could spend ~30min)
+3. build qt by executing "./configure" and "make" in the terminal in the qt folder (could spend ~30min).
+
 If encounter error "bash: ./configure: /bin/sh^M: bad interpreter: No such file or directory", refer to <a href='https://stackoverflow.com/questions/2920416/configure-bin-shm-bad-interpreter'>this</a>.
+
 If encoutner error "You don't seem to have 'make' or 'gmake' in your PATH. cannot proceed", refer to <a href='https://stackoverflow.com/questions/7353703/error-while-configuring-qt-4-6-2-on-ubuntu-you-dont-seem-to-have-make-or'>this</a>.
+
 3. Permanently add your qmake path to the system path:
     <ul><li>Edit the <code>~/.bashrc</code> file with a command line editor (e.g. <code>  nano ~/.bashrc</code>)</li>
 
