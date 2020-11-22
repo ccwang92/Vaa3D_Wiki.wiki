@@ -12,7 +12,9 @@ You should have both Qt and C++ compiler ready on your system.
 3. build qt by executing "./configure" and "make" in the terminal in the qt folder (could spend ~30min).
 
 Before configure, you may install some dependency libs:
-sudo apt-get install libfontconfig1-dev libfreetype6-dev libx11-dev libxcursor-dev libxext-dev libxfixes-dev libxft-dev libxi-dev libxrandr-dev libxrender-dev. Their function can be found <a href='https://doc.qt.io/archives/qt-4.8/requirements-x11.html'>here</a>. Otherwise the GUI may look very old-fashioned.
+
+<pre><code>$sudo apt-get install libfontconfig1-dev libfreetype6-dev libx11-dev libxcursor-dev libxext-dev libxfixes-dev libxft-dev libxi-dev libxrandr-dev libxrender-dev</code></pre>
+Their functions can be found <a href='https://doc.qt.io/archives/qt-4.8/requirements-x11.html'>here</a>. Otherwise the GUI may look very old-fashioned.
 
 If encounter error "You don't seem to have 'make' or 'gmake' in your PATH. cannot proceed", refer to <a href='https://stackoverflow.com/questions/7353703/error-while-configuring-qt-4-6-2-on-ubuntu-you-dont-seem-to-have-make-or'>this</a>: using 'unzip -a *.zip' to unzip the Qt source code.
 
