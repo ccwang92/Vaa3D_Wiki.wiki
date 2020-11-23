@@ -134,7 +134,7 @@ The last few lines create symbolic links for necessary header files and output p
 
 You may replace the "-j4" using "-j8", "-j2", or "-j16", depending on how many CPU cores your have on your machine. Note that the "make" command on some systems (e.g. Ubuntu) may not recognize the "-j" parameter. In such case, you can just run "build.linux" without that parameter.
 
-
+If you are using Qt-creator to debug and encounter the error that 'Could not load the Qt platform plugin "xcb"', try install 'libxcb-xinerama0'.
 
 
 ### Caveat:
